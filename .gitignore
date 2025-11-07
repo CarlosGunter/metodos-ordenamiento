@@ -1,0 +1,34 @@
+# Root .gitignore for the monorepo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+
+# Java build outputs
+**/target/
+**/build/
+**/dist/
+*.class
+
+# Maven and Ant specific
+*.log
+
+# NetBeans
+nbproject/private/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Local dependency jars (uncomment if you want to version local jars)
+# lib/*.jar
